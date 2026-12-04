@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/yugabytedb/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([f8d93bd](https://github.com/CoCreateJS/yugabytedb/commit/f8d93bdb99f76de1cb1e1a3f3f1e2de71d747a9c))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([a8f1124](https://github.com/CoCreateJS/yugabytedb/commit/a8f11246bfb9388d59797897560cba4b03331f3c))
+* update server dependencies and database behavior ([a6190da](https://github.com/CoCreateJS/yugabytedb/commit/a6190da90466778dce9bbfbeb5aefc2b9c5e02b7))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/yugabytedb/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
