@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/yugabytedb/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([093a49a](https://github.com/CoCreateJS/yugabytedb/commit/093a49a4ce75f96d1da4f758f52ef6ac9351c0d7))
+
 # [3.0.0](https://github.com/CoCreateJS/yugabytedb/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 
